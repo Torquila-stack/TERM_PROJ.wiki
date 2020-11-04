@@ -11,3 +11,7 @@ Another GUI to display the Table.
 
 We can try to connect via** mysql connector**. 
 Or we use a standard array.
+
+We can use a Lib package and create Java classes there that store the user-input info.
+
+Up to you guys!
